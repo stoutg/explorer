@@ -8,7 +8,9 @@
 | 11/04/26 | [Spotlight bulb](https://a.co/d/08fv6Vte)                          | 40.43    |
 | 11/13/26 | Center console                                                     | 113.71   |
 | 11/24/25 | Windshield                                                         | 405.00   |
-|          | Windshield trim                                                    | 100      |
+| 11/25/26 | [Center console divider](https://a.co/d/00Y4FYPz)                  | 11.99    |
+| 11/25/26 | [Shifter pocket filler](https://a.co/d/04LduMfL)                   | 23.99    |
+| 11/26/26 | [Round hole caps](https://a.co/d/0j9uhlgL)                         | 5.99     |
 # maintenance history 
 
 | Date     | Miles  | Description                  |
@@ -20,3 +22,5 @@
 | 11/07/26 | 78,875 | Replaced the spotlight bulb  |
 | 11/18/26 | 79,139 | Installed new center console |
 | 11/24/26 |        | New windshield               |
+| 11/27/26 |        | Remove spotlight handle      |
+|          |        |                              |
