@@ -12,6 +12,8 @@
 | 11/25/26 | [Shifter pocket filler](https://a.co/d/04LduMfL)                                                                                                                                                                                     | 23.99    |
 | 11/26/26 | [Round hole caps](https://a.co/d/0j9uhlgL)                                                                                                                                                                                           | 5.99     |
 | 12/01/26 | [License plate screws](https://www.menards.com/main/tools/automotive/automotive-accessories/license-plate-frames/cruiser-reg-license-plate-frame-locking-fasteners-sae-stainless-star-pin/81200/p-1444428007771-c-1527167451378.htm) | 1.99     |
+| 12/03/26 | Windshield trim                                                                                                                                                                                                                      | 100.00   |
+| 12/04/26 | [Windshield wiper cowl](https://www.ebay.com/itm/286579662614)                                                                                                                                                                       | 71.57    |
 # maintenance history 
 
 | Date     | Miles  | Description                        |
@@ -26,3 +28,4 @@
 | 11/27/26 |        | Remove spotlight handle            |
 | 11/29/26 |        | Capped spotlight handle hole       |
 | 12/01/26 |        | Installed new license plate screws |
+| 12/03/26 |        | New windshield trim installed      |
